@@ -6,6 +6,7 @@
     <img src="https://img.shields.io/badge/platform-Windows-2563EB?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
     <img src="https://img.shields.io/badge/connection-USB%20%2F%20receiver-475569?style=flat-square" alt="USB and receiver" />
   </p>
+  <p>简体中文 · <a href="./README.en.md">English</a></p>
   <p><strong>给 Logitech / Logi 键盘和鼠标用户的轻量电量面板。</strong></p>
   <p>如果你平时需要打开 G HUB 或 Logi Options+ 才能查看电量，LogiBattery 可以显示兼容设备的电量与充电状态，并在电量偏低时发送 Windows 通知。</p>
   <p><a href="#下载与使用">下载</a> · <a href="#支持范围">支持范围</a> · <a href="#低电量提醒">低电量提醒</a> · <a href="#本机自行打包">从源码构建</a></p>
